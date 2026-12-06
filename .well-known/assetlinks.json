@@ -5,4 +5,12 @@
         "package_name": "io.github.tarekdawoud.twa",
         "sha256_cert_fingerprints": ["90:0A:FA:C0:56:E7:B2:73:D4:6A:8E:E2:14:0A:E7:78:1F:45:98:EE:53:B6:33:E4:C2:5D:5E:6D:9D:C6:51:6D"]
       }
+    },
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tarekdawoud.spelling",
+        "sha256_cert_fingerprints": ["15:C9:A1:A0:B2:06:92:9F:58:55:0E:19:88:C3:4C:4C:9D:6E:B4:11:95:71:39:F5:5F:D6:8B:3C:9D:2E:BB:35"]
+      }
     }]
